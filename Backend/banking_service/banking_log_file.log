@@ -1,0 +1,7 @@
+[32m2026-06-17 00:04:50.637[0;39m [DEBUG] c.f.b.s.AccountServiceImp [http-nio-8383-exec-1] Fetching all accounts
+[32m2026-06-17 00:04:59.377[0;39m [INFO] c.f.b.s.AccountServiceImp [http-nio-8383-exec-2] Fetching accounts for userId: 1
+[32m2026-06-17 00:05:06.852[0;39m [DEBUG] c.f.b.s.AccountServiceImp [http-nio-8383-exec-3] Fetching account by id: 1
+[32m2026-06-17 00:11:45.825[0;39m [DEBUG] c.f.b.s.AccountServiceImp [http-nio-8383-exec-1] Fetching all accounts
+[32m2026-06-17 00:11:53.461[0;39m [INFO] c.f.b.s.AccountServiceImp [http-nio-8383-exec-2] Fetching accounts for userId: 3
+[32m2026-06-17 00:12:02.053[0;39m [DEBUG] c.f.b.s.AccountServiceImp [http-nio-8383-exec-3] Fetching account by id: 6
+[32m2026-06-17 11:53:14.581[0;39m [DEBUG] c.f.b.s.AccountServiceImp [http-nio-8383-exec-4] Fetching all accounts

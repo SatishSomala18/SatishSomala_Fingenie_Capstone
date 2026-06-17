@@ -1,0 +1,26 @@
+[32m2026-06-17 00:05:59.732[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-1] Login API called for user: kohli
+[32m2026-06-17 00:06:07.591[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-2] Verify OTP API called for userId: 1
+[32m2026-06-17 00:06:24.557[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-3] Login API called for user: rohit
+[32m2026-06-17 00:06:34.819[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-4] Verify OTP API called for userId: 2
+[32m2026-06-17 00:10:26.099[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-1] Login API called for user: dhoni
+[32m2026-06-17 00:10:34.101[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-2] Verify OTP API called for userId: 3
+[32m2026-06-17 00:10:48.632[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-3] Login API called for user: kohli
+[32m2026-06-17 00:10:55.839[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-4] Verify OTP API called for userId: 1
+[32m2026-06-17 09:24:41.265[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-4] Login API called for user: rohit
+[32m2026-06-17 09:24:41.265[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-3] Login API called for user: rohit
+[32m2026-06-17 09:24:41.265[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-2] Login API called for user: rohit
+[32m2026-06-17 09:24:41.265[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-5] Login API called for user: rohit
+[32m2026-06-17 09:24:41.406[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-1] Login API called for user: rohit
+[32m2026-06-17 09:25:11.858[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-6] Verify OTP API called for userId: 2
+[32m2026-06-17 09:25:17.200[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-7] Login API called for user: rohit
+[32m2026-06-17 09:25:22.341[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-8] Verify OTP API called for userId: 2
+[32m2026-06-17 09:25:26.571[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-9] Login API called for user: rohit
+[32m2026-06-17 09:25:33.117[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-10] Verify OTP API called for userId: 2
+[32m2026-06-17 09:25:36.198[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-1] Login API called for user: rohit
+[32m2026-06-17 09:25:38.308[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-2] Verify OTP API called for userId: 2
+[32m2026-06-17 11:52:52.620[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-8] Login API called for user: kohli
+[32m2026-06-17 11:52:58.121[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-9] Verify OTP API called for userId: 1
+[32m2026-06-17 12:50:06.363[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-1] Login API called for user: kohli
+[32m2026-06-17 12:50:09.064[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-2] Verify OTP API called for userId: 1
+[32m2026-06-17 13:24:16.577[0;39m [INFO] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-3] Login API called for user: kohli
+[32m2026-06-17 13:24:19.513[0;39m [WARN] com.wipro.auth_service.controller.AuthController [http-nio-8181-exec-4] Verify OTP API called for userId: 1
